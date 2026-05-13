@@ -3,7 +3,7 @@
   "name": "tombola-raider",
   "display_name": "Tombola Raider",
   "description": "spinny music monster",
-  "visibility": "private",
+  "visibility": "internal",
   "authors": [
     {
       "display_name": "Kenji + Tony"
