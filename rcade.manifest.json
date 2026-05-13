@@ -1,0 +1,18 @@
+{
+  "$schema": "https://rcade.dev/manifest.schema.json",
+  "name": "tombola-raider",
+  "display_name": "Tombola Raider",
+  "description": "spinny music monster",
+  "visibility": "private",
+  "authors": [
+    {
+      "display_name": "Kenji + Tony"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
